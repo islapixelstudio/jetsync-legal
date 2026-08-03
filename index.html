@@ -1,35 +1,91 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy and Terms of Use for the JetSync iOS app.">
-  <meta name="robots" content="index,follow">
-  <meta name="color-scheme" content="light dark">
-  <title>JetSync Legal</title>
-  <link rel="stylesheet" href="./assets/styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Isla Pixel Studio – Legal & Support</title>
+  <meta name="description" content="Public legal and support pages for Isla Pixel Studio iOS apps." />
+  <meta name="robots" content="index,follow" />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg:#09131e;
+      --card:rgba(255,255,255,.07);
+      --card2:rgba(255,255,255,.045);
+      --text:rgba(244,248,251,.94);
+      --muted:rgba(244,248,251,.70);
+      --border:rgba(143,228,219,.16);
+      --accent:#8fe4db;
+      --accent2:#d8ba73;
+      --shadow:0 18px 54px rgba(0,0,0,.42);
+      --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#f7f9fc;
+        --card:rgba(255,255,255,.86);
+        --card2:rgba(24,59,99,.045);
+        --text:#111827;
+        --muted:#5b6675;
+        --border:#d8e4ec;
+        --accent:#183b63;
+        --accent2:#d6b36a;
+        --shadow:0 18px 54px rgba(15,39,71,.10);
+      }
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:var(--sans);
+      color:var(--text);
+      background:
+        radial-gradient(1100px 650px at 12% -12%, rgba(143,228,219,.23), transparent 56%),
+        radial-gradient(850px 560px at 95% 0%, rgba(216,186,115,.18), transparent 52%),
+        radial-gradient(920px 700px at 50% 116%, rgba(31,138,138,.15), transparent 56%),
+        var(--bg);
+    }
+    main{max-width:860px;margin:0 auto;padding:42px 20px 72px}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:24px;box-shadow:var(--shadow);backdrop-filter:blur(18px)}
+    .brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+    .dot{width:12px;height:12px;border-radius:99px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 10px 30px rgba(143,228,219,.25)}
+    h1{margin:0 0 10px;font-size:30px;letter-spacing:-.03em}
+    h2{margin:24px 0 10px;font-size:15px;letter-spacing:.01em;text-transform:uppercase;color:var(--muted)}
+    p{margin:0 0 14px;color:var(--muted);line-height:1.6}
+    .links{display:grid;gap:12px;margin-top:12px}
+    .link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 16px;border-radius:16px;border:1px solid var(--border);background:var(--card2);font-weight:650}
+    .link::after{content:"→";font-size:18px;line-height:1;color:var(--muted)}
+    .meta{font-size:13px;color:var(--muted);margin-top:22px}
+  </style>
 </head>
 <body>
-  <main class="home-main">
-    <section class="card home-card">
-      <div class="brand" aria-label="JetSync Legal">
-        <div class="brand-mark" aria-hidden="true"></div>
-        <div class="brand-copy"><strong>JetSync</strong><span>Legal</span></div>
+  <main>
+    <div class="card">
+      <div class="brand" aria-label="Isla Pixel Studio">
+        <div class="dot" aria-hidden="true"></div>
+        <strong>Isla Pixel Studio</strong>
       </div>
 
-      <h1>JetSync Legal</h1>
-      <p>Public legal documents for the JetSync iOS app, operated by Nataliia Litvinova.</p>
+      <h1>Legal &amp; Support</h1>
+      <p>Public legal documents and support resources for our iOS apps.</p>
 
-      <div class="home-links">
-        <a class="home-link" href="./privacy/">Privacy Policy <span>Data and privacy</span></a>
-        <a class="home-link" href="./terms/">Terms of Use <span>Rules and subscriptions</span></a>
+      <h2>TripScout</h2>
+      <div class="links">
+        <a class="link" href="./privacy/">Privacy Policy</a>
+        <a class="link" href="./terms/">Terms of Use</a>
       </div>
 
-      <div class="home-meta">
-        Contact: <a href="mailto:islapixelstudio@gmail.com">islapixelstudio@gmail.com</a><br>
-        Last updated: July 23, 2026
+      <h2>JetSync</h2>
+      <div class="links">
+        <a class="link" href="./jetsync-support/">JetSync Support</a>
       </div>
-    </section>
+
+      <div class="meta">
+        Contact: <a href="mailto:islapixelstudio@gmail.com">islapixelstudio@gmail.com</a>
+      </div>
+    </div>
   </main>
 </body>
 </html>
